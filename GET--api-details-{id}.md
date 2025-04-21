@@ -31,7 +31,7 @@
       facts: {
         fact: string,
         value: string,
-      }[],
+      }[]
     },
 
     stats: {
@@ -71,7 +71,7 @@
 
       // 사육 난이도: 1 ~ 5
       difficulty: number,
-    },
-  },
+    }
+  }
 }
 ```
