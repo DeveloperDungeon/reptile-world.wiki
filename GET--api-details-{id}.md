@@ -11,15 +11,10 @@
 * `200`
 ```ts
 {
-  entity: {
-    id: string,
-    name: string,
-    species: string,
-    gender: string,
+  entity: EntityData,
 
-    // 배너에 표시할 이미지 리스트
-    bannerImages: string[],
-  },
+  // 배너에 표시할 이미지 리스트
+  bannerImages: string[],
 
   // 브리더 정보
   breeder: {
