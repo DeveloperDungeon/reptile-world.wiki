@@ -16,5 +16,8 @@
   // "FEMALE": 암컷
   // "UNKNOWN": 미정 (너무 어릴 경우)
   gender: string,
+
+  // 해당 개체에 대한 설명
+  description: string,
 }
 ```
