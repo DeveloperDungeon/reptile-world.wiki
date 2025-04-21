@@ -17,18 +17,7 @@
   bannerImages: string[],
 
   // 브리더 정보
-  breeder: {
-    id: string,
-    name: string,
-    description: string,
-
-    // 브리더 정보에 표시할 내용.
-    // 경력: 12년, 브리딩 수: 150마리 등
-    facts: {
-      fact: string,
-      value: string,
-    }[],
-  },
+  breeder: BreederData,
 
   stats: {
     // 크기: 밀리미터 단위로 반환 (180 = 18cm)
@@ -70,3 +59,6 @@
   },
 }
 ```
+
+* EntityData: https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData
+* BreederData: https://github.com/DeveloperDungeon/reptile-world/wiki/BreederData
