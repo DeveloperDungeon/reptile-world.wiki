@@ -19,5 +19,8 @@
 
   // 해당 개체에 대한 설명
   description: string,
+
+  // 개체의 대표 이미지
+  imageSrc: string,
 }
 ```
