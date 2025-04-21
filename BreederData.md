@@ -5,7 +5,10 @@
   id: string,
   name: string,
 
-  // 브리더의 소개 글
+  // 프로필 이미지
+  imageSrc: string,
+
+  // 소개 글
   description: string,
 
   // 브리더 정보에 표시할 내용.
