@@ -3,7 +3,7 @@
 ```ts
 EntityData & { 
   // 짝짓기 상대들 리스트
-  mates: {
+  mates?: {
     // 짝짓기 상대
     mate: FamilyMemberData,
     // 해당 상대와 생산한 후손 리스트
