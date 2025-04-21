@@ -18,7 +18,7 @@
     gender: string,
 
     // 배너에 표시할 이미지 리스트
-    bannerImages: string[]
+    bannerImages: string[],
   },
 
   // 브리더 정보
@@ -32,7 +32,7 @@
     facts: {
       fact: string,
       value: string,
-    }[]
+    }[],
   },
 
   stats: {
@@ -72,6 +72,6 @@
 
     // 사육 난이도: 1 ~ 5
     difficulty: number,
-  }
+  },
 }
 ```
