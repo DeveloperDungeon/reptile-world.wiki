@@ -33,40 +33,40 @@
 ```ts
 {
   // 크기: 밀리미터 단위로 반환 (180 = 18cm)
-  size: {
+  size?: {
     minMm: number,
     maxMm: number,
   },
   
   // 수명: 일 단위로 반환 (365 = 1년)
-  lifespan: {
+  lifespan?: {
     minDays: number,
     maxDays: number,
   },
 
   // 서식지 (열대, 교목성 등)
-  habitat: string[],
+  habitat?: string[],
 
   // 환경 온도
-  temperature: {
+  temperature?: {
     minCelcius: number,
     maxCelcius: number,
   },
 
   // 환경 습도
-  humidity: {
+  humidity?: {
     // 0 ~ 1 사이의 값 (0.8 = 80%)
     min: number,
     max: number,
   },
 
   // 가격 범위
-  price: {
+  price?: {
     minWon: number,
     maxWon: number,
   },
 
   // 사육 난이도: 1 ~ 5
-  difficulty: number,
+  difficulty?: number,
 }
 ```
