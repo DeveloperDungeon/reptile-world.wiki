@@ -12,4 +12,5 @@ EntityData & {
 }
 ```
 
-* EntityData: https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData
+## 데이터 타입 링크
+* [EntityData](https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData)
