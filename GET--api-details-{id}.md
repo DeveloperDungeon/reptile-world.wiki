@@ -29,3 +29,12 @@
 * [EntityData](https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData)
 * [BreederData](https://github.com/DeveloperDungeon/reptile-world/wiki/BreederData)
 * [FamilyMemberData](https://github.com/DeveloperDungeon/reptile-world/wiki/FamilyMemberData)
+
+## 가계도 생성 시
+가계도에 포함되어 있는 개체 중 최상위 개체 기준으로 반환
+
+![스크린샷 2025-04-23 111331](https://github.com/user-attachments/assets/a3038bb9-7041-4a83-9c3f-344353ece385)
+
+형제의 짝짓기는 관심 없음
+
+![아트보드 1](https://github.com/user-attachments/assets/7a1a8353-63e3-455a-a02e-17e2624dffa3)
