@@ -19,8 +19,12 @@
 
   // 브리더 정보
   breeder: BreederData,
+
+  // 가계도 (최상위 개체 기준)
+  familyTree: FamilyMemberData,
 }
 ```
 
 * EntityData: https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData
 * BreederData: https://github.com/DeveloperDungeon/reptile-world/wiki/BreederData
+* FamilyMemberData: https://github.com/DeveloperDungeon/reptile-world/wiki/FamilyMemberData
