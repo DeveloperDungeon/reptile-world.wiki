@@ -25,6 +25,7 @@
 }
 ```
 
-* EntityData: https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData
-* BreederData: https://github.com/DeveloperDungeon/reptile-world/wiki/BreederData
-* FamilyMemberData: https://github.com/DeveloperDungeon/reptile-world/wiki/FamilyMemberData
+## 데이터 타입 링크
+* [EntityData](https://github.com/DeveloperDungeon/reptile-world/wiki/EntityData)
+* [BreederData](https://github.com/DeveloperDungeon/reptile-world/wiki/BreederData)
+* [FamilyMemberData](https://github.com/DeveloperDungeon/reptile-world/wiki/FamilyMemberData)
