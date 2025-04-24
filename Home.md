@@ -1,1 +1,1 @@
-Welcome to the reptile-world wiki!
+브리딩 용어 정리: [링크](https://matang-gooree.tistory.com/entry/2-%ED%81%AC%EB%A0%88%EC%8A%A4%ED%8B%B0%EB%93%9C-%EA%B2%8C%EC%BD%94-%EB%B8%8C%EB%A6%AC%EB%94%A9-%EC%9A%A9%EC%96%B4-%EC%A0%95%EB%A6%AC)
